@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<rect width="1200" height="320" fill="#14141b"/>
+<path d="M732 330L885 -10H1200V330Z" fill="#8155ad"/>
+<path d="M754 330L912 -10" stroke="#ff619e" stroke-width="12"/>
+<path d="M800 330L955 -10H1200V330Z" fill="#063c48"/>
+<path d="M846 330L1002 -10H1200V330Z" fill="#e9ce8e"/>
+<path d="M889 330L1044 -10H1200V330Z" fill="#14141b"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="bold">
+<text x="60" y="65" font-size="21" letter-spacing="5" fill="#ff75ae">GTAVI   /   COLLECTION 01</text>
+<text x="51" y="187" font-size="123" letter-spacing="-5" fill="#fbf8ee">BRIZARD</text>
+<text x="60" y="262" font-size="50" letter-spacing="9" fill="#fbf8ee">CLOTHES PACK</text>
+<text x="1127" y="263" text-anchor="end" fill="#fbf8ee" font-size="23">V 1.0.0</text>
+</g></svg>

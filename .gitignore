@@ -1,0 +1,9 @@
+dist/
+__pycache__/
+*.zip
+*.exe
+*.dll
+*.rpf
+*.zmt
+*.glb
+.env
