@@ -4,7 +4,7 @@
 
 **Six mods · Nine wearable items · One Windows installer**
 
-[**Download the installer**](https://github.com/brizzaard/Brizard-Clothes-Pack/releases/latest/download/Brizard-Clothes-Pack.exe) · [Release notes and checksums](https://github.com/brizzaard/Brizard-Clothes-Pack/releases/latest) · [Installation](#installation) · [Find the clothes](#find-the-clothes)
+[**Download the installer**](https://github.com/brizzaard/Brizard-Clothes-Pack/releases/latest/download/Brizard-Clothes-Pack.exe) · [Release notes and checksums](https://github.com/brizzaard/Brizard-Clothes-Pack/releases/latest) · [Installation](#installation) · [Find the clothes](#find-the-clothes) · [Preview all nine items](#preview)
 
 Dress Lucia in a pink APESHIT x La Secte jersey or a black 667 x Corteiz tracksuit or Jason in a Vice City basketball kit, a Real Madrid away-day outfit, Sean Wotherspoon sneakers or a Toronto Raptors warm-up jacket. The pack replaces existing store variants. Their original names, prices and thumbnails stay in the game.
 
@@ -45,19 +45,35 @@ Dress Lucia in a pink APESHIT x La Secte jersey or a black 667 x Corteiz tracksu
 | Aline's Thrift Store | Orson Keele track jacket, navy, red and white | Black 667 x Corteiz jacket with black inner collar and zipper facing |
 | Aline's Thrift Store | Broker joggers, light heather gray | Black 667 x Corteiz joggers |
 
-![Lucia football jersey, front and back](docs/apeshit.png)
-
-![Lucia tracksuit projection](docs/lucia.png)
-
 Store labels are translated from the French catalog and may vary by language. Wear the Raptors jacket closed to align the front design.
 
 ## Preview
+
+These offline renders show all nine items. Trim, lighting and fit may vary in game.
+
+### Jason · Men
+
+**Vice City WADE 3** · Endzone
+
+![Black and pink Vice City jersey from the front and back with matching joggers](docs/wade.png)
+
+**Real Madrid MBAPPÉ 10** · Eris, Sahara Arena
+
+![White Real Madrid jersey from the front and back with teal track pants](docs/madrid.png)
 
 | Toronto Raptors | Sean Wotherspoon |
 | :---: | :---: |
 | ![Front and back of the warm-up jacket](docs/raptors.png) | ![Sneaker side profile](docs/wotherspoon.png) |
 
-These are offline projections. The game retains the original garment shapes and materials.
+### Lucia · Women
+
+**APESHIT x La Secte 667** · Aline’s Thrift Store
+
+![Pink football jersey with a straight hem, front and back](docs/apeshit.png)
+
+**667 x Corteiz** · Aline’s Thrift Store
+
+![Black track jacket and matching joggers with gold badges](docs/lucia.png)
 
 ## Removal and troubleshooting
 
