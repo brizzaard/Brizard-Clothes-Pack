@@ -98,7 +98,7 @@ class Installer {
     static int Main(string[] args) {
         bool menu=args.Length==0;
         try {
-            Console.WriteLine("BRIZARD CLOTHES PACK   /   1.2.0");
+            Console.WriteLine("BRIZARD CLOTHES PACK   /   1.2.1");
             Console.WriteLine("Jason / Men     Wade, Madrid, Wotherspoon, Raptors");
             Console.WriteLine("Lucia / Women   667 x Corteiz tracksuit, APESHIT x La Secte jersey");
             string mode;

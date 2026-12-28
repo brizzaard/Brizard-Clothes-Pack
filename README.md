@@ -8,6 +8,8 @@
 
 Dress Lucia in a pink APESHIT x La Secte jersey or a black 667 x Corteiz tracksuit or Jason in a Vice City basketball kit, a Real Madrid away-day outfit, Sean Wotherspoon sneakers or a Toronto Raptors warm-up jacket. The pack replaces existing store variants. Their original names, prices and thumbnails stay in the game.
 
+> **Startup fix** — Use pack 1.2.1 or later for the Rivers 9 jersey. This version preserves the original secondary palette block size.
+
 ## Installation
 
 | Requirement | Tested configuration |

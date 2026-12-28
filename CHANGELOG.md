@@ -1,3 +1,7 @@
+# 1.2.1
+
+Startup fix for Lucia's Rivers 9 replacement at Endzone. APESHIT x La Secte 1.0.1 leaves the secondary color table untouched so the first compressed block retains its original size. The jersey texture is unchanged. Upgrade 1.2.0 using the installer with the game closed.
+
 # 1.2.0
 
 Lucia / Women gains a pink APESHIT x La Secte 667 football jersey at Endzone. Select Rivers 9 in bright teal, pink and white. The original V-neck cut remains. Six mods now cover nine items.
