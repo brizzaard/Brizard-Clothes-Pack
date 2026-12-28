@@ -1,3 +1,7 @@
+# 1.1.1
+
+Lucia / Women: 667 x Corteiz 1.0.1 sets the inner collar and zipper facing to black on the Orson Keele jacket at Aline's Thrift Store. The joggers and Jason's collection are unchanged.
+
 # 1.1.0
 
 Adds the 667 x Corteiz jacket and joggers for Lucia at Aline's Thrift Store. The installer and shopping guide now separate Jason (men) and Lucia (women). Five standalone mods supply eight pieces. The four Jason designs are unchanged.

@@ -12,6 +12,7 @@ for entry in inputs:
     with zipfile.ZipFile(src) as z:
         manifest=json.loads(z.read("vicerpf-mod.json"))
         if manifest["build"]!="1.0.2.1" or manifest["name"]!=entry["id"]: raise ValueError(src)
+        if entry.get("version",manifest["version"])!=manifest["version"]: raise ValueError(src)
         for key in manifest["files"]:
             data=z.read(key)
             if key.endswith(".png"):
@@ -39,5 +40,5 @@ for key,data in sorted(textures.items()):
     (dest/Path(key).name).write_bytes(data)
     lines.append(key+" "+h(data))
 (dest/"index.txt").write_text("\n".join(lines)+"\n")
-meta=dict(name="brizard-clothes-pack",author="Brizard",version="1.1.0",build="1.0.2.1",description="Brizard Clothes Pack | "+" / ".join(items),files=sorted([*raw,*textures]))
+meta=dict(name="brizard-clothes-pack",author="Brizard",version="1.1.1",build="1.0.2.1",description="Brizard Clothes Pack | "+" / ".join(items),files=sorted([*raw,*textures]))
 (dest/"vicerpf-mod.json").write_text(json.dumps(meta,indent=2))

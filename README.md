@@ -40,7 +40,7 @@ Dress Lucia in a black 667 x Corteiz tracksuit or Jason in a Vice City basketbal
 
 | Store | Original selection | Replacement |
 | --- | --- | --- |
-| Aline's Thrift Store | Orson Keele track jacket, navy, red and white | Black 667 x Corteiz jacket |
+| Aline's Thrift Store | Orson Keele track jacket, navy, red and white | Black 667 x Corteiz jacket with black inner collar and zipper facing |
 | Aline's Thrift Store | Broker joggers, light heather gray | Black 667 x Corteiz joggers |
 
 ![Lucia tracksuit projection](docs/lucia.png)
