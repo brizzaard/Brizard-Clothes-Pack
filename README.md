@@ -53,27 +53,19 @@ These offline renders show all nine items. Trim, lighting and fit may vary in ga
 
 ### Jason · Men
 
-**Vice City WADE 3** · Endzone
+| Vice City WADE 3 | Real Madrid MBAPPÉ 10 |
+| :---: | :---: |
+| ![Black and pink Vice City jersey from the front and back with matching joggers](docs/wade.png) | ![White Real Madrid jersey from the front and back with teal track pants](docs/madrid.png) |
 
-![Black and pink Vice City jersey from the front and back with matching joggers](docs/wade.png)
-
-**Real Madrid MBAPPÉ 10** · Eris, Sahara Arena
-
-![White Real Madrid jersey from the front and back with teal track pants](docs/madrid.png)
-
-| Toronto Raptors | Sean Wotherspoon |
+| Toronto Raptors 1995–96 | Sean Wotherspoon |
 | :---: | :---: |
 | ![Front and back of the warm-up jacket](docs/raptors.png) | ![Sneaker side profile](docs/wotherspoon.png) |
 
 ### Lucia · Women
 
-**APESHIT x La Secte 667** · Aline’s Thrift Store
-
-![Pink football jersey with a straight hem, front and back](docs/apeshit.png)
-
-**667 x Corteiz** · Aline’s Thrift Store
-
-![Black track jacket and matching joggers with gold badges](docs/lucia.png)
+| APESHIT x La Secte 667 | 667 x Corteiz |
+| :---: | :---: |
+| ![Pink football jersey with a straight hem, front and back](docs/apeshit.png) | ![Black track jacket and matching joggers with gold badges](docs/lucia.png) |
 
 ## Removal and troubleshooting
 
