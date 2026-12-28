@@ -1,3 +1,7 @@
+# 1.3.0
+
+Lucia / Women: APESHIT x La Secte 667 now uses the white Shodi T-shirt at Aline's Thrift Store for a full-length fit with a straight hem and black crew neck. Rivers 9 returns to its original look at Endzone. Select the new item after updating.
+
 # 1.2.1
 
 Startup fix for Lucia's Rivers 9 replacement at Endzone. APESHIT x La Secte 1.0.1 leaves the secondary color table untouched so the first compressed block retains its original size. The jersey texture is unchanged. Upgrade 1.2.0 using the installer with the game closed.

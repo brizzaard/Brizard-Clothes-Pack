@@ -8,7 +8,6 @@
 
 Dress Lucia in a pink APESHIT x La Secte jersey or a black 667 x Corteiz tracksuit or Jason in a Vice City basketball kit, a Real Madrid away-day outfit, Sean Wotherspoon sneakers or a Toronto Raptors warm-up jacket. The pack replaces existing store variants. Their original names, prices and thumbnails stay in the game.
 
-> **Startup fix** — Use pack 1.2.1 or later for the Rivers 9 jersey. This version preserves the original secondary palette block size.
 
 ## Installation
 
@@ -42,7 +41,7 @@ Dress Lucia in a pink APESHIT x La Secte jersey or a black 667 x Corteiz tracksu
 
 | Store | Original selection | Replacement |
 | --- | --- | --- |
-| Endzone | Football jerseys, Rivers 9, bright teal, pink and white | Pink APESHIT x La Secte 667 jersey |
+| Aline's Thrift Store | Shodi T-shirt, white | Pink APESHIT x La Secte 667 jersey, straight hem and crew neck |
 | Aline's Thrift Store | Orson Keele track jacket, navy, red and white | Black 667 x Corteiz jacket with black inner collar and zipper facing |
 | Aline's Thrift Store | Broker joggers, light heather gray | Black 667 x Corteiz joggers |
 
