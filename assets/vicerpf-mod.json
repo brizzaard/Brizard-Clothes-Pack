@@ -1,14 +1,15 @@
 {
   "name": "brizard-clothes-pack",
   "author": "Brizard",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "build": "1.0.2.1",
-  "description": "Brizard Clothes Pack | Jason - vice-city-six 0.7.1 / Jason - eris-madrid-10 1.0.3 / Jason - corduroy-97 1.0.0 / Jason - toronto-raptors-1995 1.0.0 / Lucia - lucia-667-corteiz 1.0.1 / Lucia - lucia-667-apeshit 1.1.0",
+  "description": "Brizard Clothes Pack | Jason - vice-city-six 0.7.1 / Jason - eris-madrid-10 1.0.3 / Jason - corduroy-97 1.0.0 / Jason - toronto-raptors-1995 1.0.0 / Lucia - lucia-667-corteiz 1.0.1 / Lucia - lucia-667-apeshit 1.1.0 / Lucia - lucia-chicago-bulls 1.0.0",
   "files": [
     "data.rpf/1b7970fced1dfae8.zmt",
     "data.rpf/4cea80659ef19fb7.zmt",
     "data.rpf/6ab81b1b19b674e2.zmt",
     "data/ttdb/peds/decorations_0_3.ttpf/0db4db4ec1ca862c.png",
+    "data/ttdb/peds/decorations_0_3.ttpf/4aa07ddda824a684.png",
     "data/ttdb/peds/decorations_0_3.ttpf/85bce838b1c73af4.png",
     "data/ttdb/peds/decorations_1_3.ttpf/56d90c7dc98fa7fd.png",
     "data/ttdb/peds/decorations_1_3.ttpf/9a1cbc3469d350f9.png",

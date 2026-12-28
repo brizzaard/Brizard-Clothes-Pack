@@ -1,3 +1,7 @@
+# 1.4.0
+
+Adds Lucia's Chicago Bulls varsity jacket at Endzone. Select the black Los Santos Pounders jacket with leather sleeves. The open front follows Lucia's original jacket. Seven mods now cover ten items.
+
 # 1.3.0
 
 Lucia / Women: APESHIT x La Secte 667 now uses the white Shodi T-shirt at Aline's Thrift Store for a full-length fit with a straight hem and black crew neck. Rivers 9 returns to its original look at Endzone. Select the new item after updating.

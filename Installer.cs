@@ -98,9 +98,9 @@ class Installer {
     static int Main(string[] args) {
         bool menu=args.Length==0;
         try {
-            Console.WriteLine("BRIZARD CLOTHES PACK   /   1.3.0");
+            Console.WriteLine("BRIZARD CLOTHES PACK   /   1.4.0");
             Console.WriteLine("Jason / Men     Wade, Madrid, Wotherspoon, Raptors");
-            Console.WriteLine("Lucia / Women   667 x Corteiz tracksuit, APESHIT x La Secte jersey");
+            Console.WriteLine("Lucia / Women   667 x Corteiz tracksuit, APESHIT jersey, Bulls jacket");
             string mode;
             if(menu) {
                 Console.WriteLine("1  Install or update\n2  Check game files only\n3  Uninstall pack\nEnter  Exit");

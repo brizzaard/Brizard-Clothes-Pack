@@ -42,5 +42,13 @@
     "character": "Lucia",
     "category": "Women",
     "version": "1.1.0"
+  },
+  {
+    "id": "lucia-chicago-bulls",
+    "folder": "GTAVI-Lucia-Chicago-Bulls",
+    "archive": "Lucia-Chicago-Bulls.zip",
+    "character": "Lucia",
+    "category": "Women",
+    "version": "1.0.0"
   }
 ]
