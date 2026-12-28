@@ -2,11 +2,11 @@
 
 # Brizard Clothes Pack
 
-**Five mods · Eight wearable items · One Windows installer**
+**Six mods · Nine wearable items · One Windows installer**
 
 [**Download the installer**](https://github.com/brizzaard/Brizard-Clothes-Pack/releases/latest/download/Brizard-Clothes-Pack.exe) · [Release notes and checksums](https://github.com/brizzaard/Brizard-Clothes-Pack/releases/latest) · [Installation](#installation) · [Find the clothes](#find-the-clothes)
 
-Dress Lucia in a black 667 x Corteiz tracksuit or Jason in a Vice City basketball kit, a Real Madrid away-day outfit, Sean Wotherspoon sneakers or a Toronto Raptors warm-up jacket. The pack replaces existing store variants. Their original names, prices and thumbnails stay in the game.
+Dress Lucia in a pink APESHIT x La Secte jersey or a black 667 x Corteiz tracksuit or Jason in a Vice City basketball kit, a Real Madrid away-day outfit, Sean Wotherspoon sneakers or a Toronto Raptors warm-up jacket. The pack replaces existing store variants. Their original names, prices and thumbnails stay in the game.
 
 ## Installation
 
@@ -40,8 +40,11 @@ Dress Lucia in a black 667 x Corteiz tracksuit or Jason in a Vice City basketbal
 
 | Store | Original selection | Replacement |
 | --- | --- | --- |
+| Endzone | Football jerseys, Rivers 9, bright teal, pink and white | Pink APESHIT x La Secte 667 jersey |
 | Aline's Thrift Store | Orson Keele track jacket, navy, red and white | Black 667 x Corteiz jacket with black inner collar and zipper facing |
 | Aline's Thrift Store | Broker joggers, light heather gray | Black 667 x Corteiz joggers |
+
+![Lucia football jersey, front and back](docs/apeshit.png)
 
 ![Lucia tracksuit projection](docs/lucia.png)
 
