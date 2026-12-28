@@ -2,11 +2,11 @@
 
 # Brizard Clothes Pack
 
-**Four mods · Six wearable items · One Windows installer**
+**Five mods · Eight wearable items · One Windows installer**
 
 [**Download the installer**](https://github.com/brizzaard/Brizard-Clothes-Pack/releases/latest/download/Brizard-Clothes-Pack.exe) · [Release notes and checksums](https://github.com/brizzaard/Brizard-Clothes-Pack/releases/latest) · [Installation](#installation) · [Find the clothes](#find-the-clothes)
 
-Dress your character in a Vice City basketball kit, a Real Madrid away-day outfit, Sean Wotherspoon sneakers or a Toronto Raptors warm-up jacket. The pack replaces existing store variants. Their original names, prices and thumbnails stay in the game.
+Dress Lucia in a black 667 x Corteiz tracksuit or Jason in a Vice City basketball kit, a Real Madrid away-day outfit, Sean Wotherspoon sneakers or a Toronto Raptors warm-up jacket. The pack replaces existing store variants. Their original names, prices and thumbnails stay in the game.
 
 ## Installation
 
@@ -25,6 +25,8 @@ Dress your character in a Vice City basketball kit, a Real Madrid away-day outfi
 
 ## Find the clothes
 
+### Jason / Men
+
 | Store | Original selection | Replacement |
 | --- | --- | --- |
 | Endzone | Richardson 35 jersey · blue and orange | Vice City WADE 3 |
@@ -33,6 +35,15 @@ Dress your character in a Vice City basketball kit, a Real Madrid away-day outfi
 | Eris, Sahara Arena | Eris Origins joggers · space gray dye and white stripe | Teal Real Madrid track pants |
 | Dr Froogal | Dirty Eris Strife 90 · rainbow tiger print | Nike Air Max 1/97 Sean Wotherspoon |
 | Aline’s Thrift Store | Void varsity jacket · midnight blue and white | Toronto Raptors 1995–96 warm-up jacket |
+
+### Lucia / Women
+
+| Store | Original selection | Replacement |
+| --- | --- | --- |
+| Aline's Thrift Store | Orson Keele track jacket, navy, red and white | Black 667 x Corteiz jacket |
+| Aline's Thrift Store | Broker joggers, light heather gray | Black 667 x Corteiz joggers |
+
+![Lucia tracksuit projection](docs/lucia.png)
 
 Store labels are translated from the French catalog and may vary by language. Wear the Raptors jacket closed to align the front design.
 

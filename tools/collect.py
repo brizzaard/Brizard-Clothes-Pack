@@ -28,7 +28,7 @@ for entry in inputs:
             for i in delta:
                 if i in edits[key] and edits[key][i]!=data[i]:raise ValueError("Overlapping edits "+key)
                 edits[key][int(i)]=data[i]
-        items.append(entry["id"]+" "+manifest["version"])
+        items.append(entry["character"]+" - "+entry["id"]+" "+manifest["version"])
 lines=[]
 for key,base in sorted(raw.items()):
     merged=bytearray(base)
@@ -39,5 +39,5 @@ for key,data in sorted(textures.items()):
     (dest/Path(key).name).write_bytes(data)
     lines.append(key+" "+h(data))
 (dest/"index.txt").write_text("\n".join(lines)+"\n")
-meta=dict(name="brizard-clothes-pack",author="Brizard",version="1.0.0",build="1.0.2.1",description="Brizard Clothes Pack | "+" / ".join(items),files=sorted([*raw,*textures]))
+meta=dict(name="brizard-clothes-pack",author="Brizard",version="1.1.0",build="1.0.2.1",description="Brizard Clothes Pack | "+" / ".join(items),files=sorted([*raw,*textures]))
 (dest/"vicerpf-mod.json").write_text(json.dumps(meta,indent=2))

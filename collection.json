@@ -1,6 +1,37 @@
 [
-  {"id":"vice-city-six","folder":"GTAVI-ViceCity-Wade","archive":"vice-city-six.zip"},
-  {"id":"eris-madrid-10","folder":"GTAVI-RealMadrid","archive":"eris-madrid-10.zip"},
-  {"id":"corduroy-97","folder":"GTAVI-Corduroy-97","archive":"Corduroy-97.zip"},
-  {"id":"toronto-raptors-1995","folder":"GTAVI-Toronto-Raptors-1995","archive":"Toronto-Raptors-1995.zip"}
+  {
+    "id": "vice-city-six",
+    "folder": "GTAVI-ViceCity-Wade",
+    "archive": "vice-city-six.zip",
+    "character": "Jason",
+    "category": "Men"
+  },
+  {
+    "id": "eris-madrid-10",
+    "folder": "GTAVI-RealMadrid",
+    "archive": "eris-madrid-10.zip",
+    "character": "Jason",
+    "category": "Men"
+  },
+  {
+    "id": "corduroy-97",
+    "folder": "GTAVI-Corduroy-97",
+    "archive": "Corduroy-97.zip",
+    "character": "Jason",
+    "category": "Men"
+  },
+  {
+    "id": "toronto-raptors-1995",
+    "folder": "GTAVI-Toronto-Raptors-1995",
+    "archive": "Toronto-Raptors-1995.zip",
+    "character": "Jason",
+    "category": "Men"
+  },
+  {
+    "id": "lucia-667-corteiz",
+    "folder": "GTAVI-667-Corteiz-Lucia",
+    "archive": "Lucia-667-Corteiz.zip",
+    "character": "Lucia",
+    "category": "Women"
+  }
 ]
