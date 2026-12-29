@@ -2,10 +2,16 @@
 import hashlib,json,subprocess,sys,zipfile
 from pathlib import Path
 import numpy as np
-vice,game=map(Path,sys.argv[1:])
+vice,game=map(Path,sys.argv[1:3])
 h=lambda data:hashlib.sha256(data).hexdigest()
 dest=Path("assets")
 inputs=json.loads(Path("collection.json").read_text())
+single=len(sys.argv)==4
+if single:
+    inputs=[item for item in inputs if item['id']==sys.argv[3]]
+    if len(inputs)!=1: raise ValueError('Unknown mod')
+    dest=Path('dist')/inputs[0]['id']
+    dest.mkdir(exist_ok=True,parents=True)
 raw={}; edits={}; textures={}; items=[]
 for entry in inputs:
     src=Path("..")/entry["folder"]/entry["archive"]
@@ -40,5 +46,6 @@ for key,data in sorted(textures.items()):
     (dest/Path(key).name).write_bytes(data)
     lines.append(key+" "+h(data))
 (dest/"index.txt").write_text("\n".join(lines)+"\n")
-meta=dict(name="brizard-clothes-pack",author="Brizard",version="1.4.0",build="1.0.2.1",description="Brizard Clothes Pack | "+" / ".join(items),files=sorted([*raw,*textures]))
+meta=dict(name="brizard-clothes-pack",author="Brizard",version="1.5.0",build="1.0.2.1",description="Brizard Clothes Pack | "+" / ".join(items),files=sorted([*raw,*textures]))
+if single: meta.update(name=manifest["name"],version=manifest["version"],description=manifest["name"])
 (dest/"vicerpf-mod.json").write_text(json.dumps(meta,indent=2))
