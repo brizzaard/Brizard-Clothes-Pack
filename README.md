@@ -2,11 +2,11 @@
 
 # Brizard Clothes Pack
 
-**Seven mods · Ten wearable items · One Windows installer**
+**Eight mods · Eleven wearable items · One Windows installer**
 
-[**Download the installer**](https://github.com/brizzaard/Brizard-Clothes-Pack/releases/latest/download/Brizard-Clothes-Pack.exe) · [Release notes and checksums](https://github.com/brizzaard/Brizard-Clothes-Pack/releases/latest) · [Installation](#installation) · [Find the clothes](#find-the-clothes) · [Preview all ten items](#preview)
+[**Download the installer**](https://github.com/brizzaard/Brizard-Clothes-Pack/releases/latest/download/Brizard-Clothes-Pack.exe) · [Release notes and checksums](https://github.com/brizzaard/Brizard-Clothes-Pack/releases/latest) · [Installation](#installation) · [Find the clothes](#find-the-clothes) · [Preview all eleven items](#preview)
 
-Lucia’s wardrobe includes a Chicago Bulls varsity jacket, a pink APESHIT x La Secte jersey and a black 667 x Corteiz tracksuit. Jason’s collection includes Vice City and Real Madrid kits, Sean Wotherspoon sneakers and a Toronto Raptors warm-up jacket. The pack replaces existing store variants. Their original names, prices and thumbnails stay in the game.
+Lucia’s wardrobe includes Air Max Plus Triple Black sneakers, a Chicago Bulls varsity jacket, a pink APESHIT x La Secte jersey and a black 667 x Corteiz tracksuit. Jason’s collection includes Vice City and Real Madrid kits, Sean Wotherspoon sneakers and a Toronto Raptors warm-up jacket. The pack replaces existing store variants. Their original names, prices and thumbnails stay in the game.
 
 
 ## Installation
@@ -52,6 +52,7 @@ The new profiles target the console game files on Windows. Native PC mode and re
 | Store | Original selection | Replacement |
 | --- | --- | --- |
 | Endzone | Los Santos Pounders jacket, leather sleeves and black | Chicago Bulls varsity jacket, open front |
+| Running Sneakers | Heat cushioned running shoes · lime and grey zebra, second variant | Nike Air Max Plus Triple Black |
 | Aline's Thrift Store | Shodi T-shirt, white | Pink APESHIT x La Secte 667 jersey, straight hem and crew neck |
 | Aline's Thrift Store | Orson Keele track jacket, navy, red and white | Black 667 x Corteiz jacket with black inner collar and zipper facing |
 | Aline's Thrift Store | Broker joggers, light heather gray | Black 667 x Corteiz joggers |
@@ -60,7 +61,7 @@ Store labels are translated from the French catalog and may vary by language. We
 
 ## Preview
 
-These offline renders show all ten items. Trim, lighting and fit may vary in game.
+These offline renders show all eleven items. Trim, lighting and fit may vary in game.
 
 ### Jason · Men
 
@@ -74,9 +75,9 @@ These offline renders show all ten items. Trim, lighting and fit may vary in gam
 
 ### Lucia · Women
 
-| Chicago Bulls · Varsity jacket |
-| :---: |
-| ![Open black jacket with ivory sleeves, five sleeve patches and the Chicago Bulls back crest](docs/bulls.png) |
+| Chicago Bulls · Varsity jacket | Nike · Air Max Plus Triple Black |
+| :---: | :---: |
+| ![Open black jacket with ivory sleeves, five sleeve patches and the Chicago Bulls back crest](docs/bulls.png) | ![Black mesh runners with tonal cage and air windows](docs/tn.png) |
 
 | APESHIT x La Secte 667 | 667 x Corteiz |
 | :---: | :---: |

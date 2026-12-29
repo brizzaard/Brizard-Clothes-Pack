@@ -1,3 +1,7 @@
+# 1.6.0
+
+Adds Lucia's Air Max Plus Triple Black to Running Sneakers. Eight mods, eleven items. Uninstall the previous pack before upgrading. Do not stack with standalone packages.
+
 # 1.5.0
 
 Adds verified Tequila 0.8.2 and larp-more-better 0.9.1 folder profiles alongside Vodka. Select the launcher root, review the target and confirm with YES. Tequila remains experimental. The seven standalone installers use the same checks. Clothing data is unchanged.

@@ -132,7 +132,7 @@ class Installer {
             Console.WriteLine("BRIZARD  /  "+Name+"  /  "+manifest.version);
             if(Name=="brizard-clothes-pack"){
                 Console.WriteLine("Jason / Men     Wade, Madrid, Wotherspoon, Raptors");
-                Console.WriteLine("Lucia / Women   667 x Corteiz, APESHIT, Bulls");
+                Console.WriteLine("Lucia / Women   667 x Corteiz, APESHIT, Bulls, Air Max Plus");
             }
             string mode;
             if(menu) {
@@ -164,4 +164,3 @@ class Installer {
         finally { if(menu){ Console.WriteLine("Press Enter to close."); Console.ReadLine(); } }
     }
 }
-
