@@ -46,6 +46,6 @@ for key,data in sorted(textures.items()):
     (dest/Path(key).name).write_bytes(data)
     lines.append(key+" "+h(data))
 (dest/"index.txt").write_text("\n".join(lines)+"\n")
-meta=dict(name="brizard-clothes-pack",author="Brizard",version="1.6.1",build="1.0.2.1",description="Brizard Clothes Pack | "+" / ".join(items),files=sorted([*raw,*textures]))
+meta=dict(name="brizard-clothes-pack",author="Brizard",version="1.6.2",build="1.0.2.1",description="Brizard Clothes Pack | "+" / ".join(items),files=sorted([*raw,*textures]))
 if single: meta.update(name=manifest["name"],version=manifest["version"],description=manifest["name"])
 (dest/"vicerpf-mod.json").write_text(json.dumps(meta,indent=2))

@@ -1,3 +1,7 @@
+# 1.6.2
+
+Lucia's Air Max Plus 1.1.1 adds rounded air windows, shaded internal supports and smoked heel reflections. The store slot and other clothing remain unchanged.
+
 # 1.6.1
 
 Lucia’s Air Max Plus 1.1.0 now replaces the $75 white and light pink mesh runners at Alpha Sports. The original Heat zebra and sage mesh variants are preserved. Uninstall the previous pack before upgrading.

@@ -1,9 +1,9 @@
 {
   "name": "brizard-clothes-pack",
   "author": "Brizard",
-  "version": "1.6.1",
+  "version": "1.6.2",
   "build": "1.0.2.1",
-  "description": "Brizard Clothes Pack | Jason - vice-city-six 0.7.1 / Jason - eris-madrid-10 1.0.3 / Jason - corduroy-97 1.0.0 / Jason - toronto-raptors-1995 1.0.0 / Lucia - lucia-667-corteiz 1.0.1 / Lucia - lucia-667-apeshit 1.1.0 / Lucia - lucia-chicago-bulls 1.0.0 / Lucia - lucia-air-max-plus 1.1.0",
+  "description": "Brizard Clothes Pack | Jason - vice-city-six 0.7.1 / Jason - eris-madrid-10 1.0.3 / Jason - corduroy-97 1.0.0 / Jason - toronto-raptors-1995 1.0.0 / Lucia - lucia-667-corteiz 1.0.1 / Lucia - lucia-667-apeshit 1.1.0 / Lucia - lucia-chicago-bulls 1.0.0 / Lucia - lucia-air-max-plus 1.1.1",
   "files": [
     "data.rpf/1b7970fced1dfae8.zmt",
     "data.rpf/4cea80659ef19fb7.zmt",

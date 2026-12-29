@@ -77,7 +77,7 @@ These offline renders show all eleven items. Trim, lighting and fit may vary in 
 
 | Chicago Bulls · Varsity jacket | Nike · Air Max Plus Triple Black |
 | :---: | :---: |
-| ![Open black jacket with ivory sleeves, five sleeve patches and the Chicago Bulls back crest](docs/bulls.png) | ![Black mesh runners with tonal cage and air windows](docs/tn.png) |
+| ![Open black jacket with ivory sleeves, five sleeve patches and the Chicago Bulls back crest](docs/bulls.png) | ![Black mesh runners with tonal cage and smoked air windows](docs/tn.png) |
 
 | APESHIT x La Secte 667 | 667 x Corteiz |
 | :---: | :---: |
