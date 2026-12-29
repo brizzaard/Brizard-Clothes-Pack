@@ -52,7 +52,7 @@ The new profiles target the console game files on Windows. Native PC mode and re
 | Store | Original selection | Replacement |
 | --- | --- | --- |
 | Endzone | Los Santos Pounders jacket, leather sleeves and black | Chicago Bulls varsity jacket, open front |
-| Running Sneakers | Heat cushioned running shoes · lime and grey zebra, second variant | Nike Air Max Plus Triple Black |
+| Alpha Sports · Ocean Beach | Running Sneakers · cushioned mesh shoes, white and light pink ($75) | Nike Air Max Plus Triple Black |
 | Aline's Thrift Store | Shodi T-shirt, white | Pink APESHIT x La Secte 667 jersey, straight hem and crew neck |
 | Aline's Thrift Store | Orson Keele track jacket, navy, red and white | Black 667 x Corteiz jacket with black inner collar and zipper facing |
 | Aline's Thrift Store | Broker joggers, light heather gray | Black 667 x Corteiz joggers |

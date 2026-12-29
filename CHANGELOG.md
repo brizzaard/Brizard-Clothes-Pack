@@ -1,3 +1,7 @@
+# 1.6.1
+
+Lucia’s Air Max Plus 1.1.0 now replaces the $75 white and light pink mesh runners at Alpha Sports. The original Heat zebra and sage mesh variants are preserved. Uninstall the previous pack before upgrading.
+
 # 1.6.0
 
 Adds Lucia's Air Max Plus Triple Black to Running Sneakers. Eight mods, eleven items. Uninstall the previous pack before upgrading. Do not stack with standalone packages.
